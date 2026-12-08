@@ -6,7 +6,7 @@ checks what your program prints and tries to explain what is wrong.
 
 Run the tests from the exercise folder with:
 
-    python test_hiking.py
+    python check_hiking.py
 """
 
 import os
